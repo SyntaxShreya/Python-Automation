@@ -1,0 +1,4 @@
+import tabula
+import pandas
+table = tabula.read_pdf('weather.pdf', pages=1)
+print(table)
